@@ -1,0 +1,19 @@
+# ZXLang Full Power Test
+say "ZXLang v3 ready!"
+
+numbers = [1,2,3]
+say numbers
+
+numbers.append(4)
+say numbers
+
+x = 0
+while x < 5 do
+    say x
+    x = x + 1
+
+func multiply(a, b) do
+    result = a * b
+    say result
+
+multiply(3, 7)
